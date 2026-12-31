@@ -1,0 +1,37 @@
+SOLARIUM BELLARIUM — V27 · CONTROLES SIMULTÂNEOS
+Uma realização Estúdio Moryá
+
+COMO ATUALIZAR
+Substitua updates/game.zip e updates/version.json no GitHub. O APK e o
+launcher Windows existentes continuam iguais. Reinicie o jogo após publicar.
+O protocolo de sala continua sendo o da V26, pois a atualização é de interface
+e entrada de controles; o motor do multiplayer e todos os assets permanecem
+idênticos. V26 e V27 podem participar da mesma sala.
+
+MULTITOUCH
+O analógico, turbo, tiros e bomba mantêm seus próprios identificadores de
+ponteiro. O fim de um toque não encerra os outros. As habilidades instantâneas
+respondem a pointerdown inclusive quando o dedo do analógico está pressionado.
+A assistência de mira não bloqueia a movimentação. O teleporte também mantém
+o comando de direção. Os limites normais de nível, cooldown, estoque e cadência
+continuam valendo. Pausa, mudança de tela, perda de foco e morte liberam os
+controles por segurança. Na ejeção, o turbo da nave deixa de ser aplicável.
+
+TAMANHO DO CURSOR
+Pausa > Movimento > Tamanho do cursor: 60% a 160%, padrão 100%, ajuste de
+5 em 5 pontos percentuais. A barra muda o diâmetro da base e do manípulo do
+analógico, mantendo sua sensibilidade relativa. A preferência fica salva no
+dispositivo, separadamente do save manual do universo. O tamanho efetivo tem
+um limite pelo espaço disponível para não cobrir outras ações. No sensor de
+inclinação o analógico e esse ajuste ficam ocultos.
+Na vertical estreita, os botões de combate passam para uma grade compacta à
+direita, preservando o espaço do analógico.
+
+VALIDAÇÃO
+Testes automatizados em JavaScript com eventos independentes de múltiplos
+ponteiros, habilidades sem clique, disparos e turbo simultâneos, bomba, portal,
+ejeção e dash, seleção de alvo sem pausa e ajuste salvo passaram. Testes de
+regressão do motor, jogabilidade, órbitas, Arcade, salvamento, transporte
+HTTP e delta também passaram. O Chromium local não estava disponível para
+testar a renderização; validar toques reais em Android e tamanhos de tela
+antes do lançamento público.
