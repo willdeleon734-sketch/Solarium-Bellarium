@@ -1,0 +1,18 @@
+SOLARIUM BELLARIUM — V24 · OFICINA MODULAR
+Uma realização Estúdio Moryá
+
+ATUALIZAÇÃO DO APK E LAUNCHER EXISTENTES
+1. Abra a pasta updates deste pacote.
+2. No repositório GitHub, substitua updates/game.zip e updates/version.json pelos arquivos desta pasta.
+3. Aguarde o GitHub Pages publicar, feche e reabra o aplicativo.
+4. Para jogo em Wi-Fi, todos os dispositivos devem executar a V24 e o criador deve reabrir a sala. O APK e o launcher não foram alterados.
+Se também usa a distribuição host/ no PC, substitua-a inteira, inclusive arena-engine.js e assets.
+
+OFICINA
+Abra o Hangar > Módulos. Selecione uma nave que já possui. A compra desbloqueia o projeto do módulo permanentemente no seu perfil local e o instala na nave selecionada. Três encaixes por nave: propulsão, armamento, núcleo. Trocar e remover módulos desbloqueados é gratuito. Cada nave conserva sua configuração. Só naves equipadas recebem bônus; piloto e NPCs não recebem os bônus. Flash e bombas não foram alterados.
+Os valores são pontos-base, 100 = 1%. Limites: 2,2% velocidade, 2,2% dano, 0,8% cadência, 2% resfriamento. Velocidade afeta aceleração normal e turbo; cadência reduz intervalo entre disparos, dano afeta armas e PEM; resfriamento acelera perda normal de calor, não reduz o bloqueio do turbo.
+Armas offline têm intervalo mínimo padrão de 180 ms, como na arena; o toque contínuo continua com intervalo-base de 190 ms. A vantagem de cadência é intencionalmente pequena. Sem novas entidades/partículas na simulação. Nove miniaturas WebP de 128 px carregadas apenas no hangar. A arena recebe IDs de módulos, valida tipos e calcula os bônus com sua própria tabela; o perfil e a economia são locais (sem validação central de propriedade/antifraude).
+
+PRESERVAÇÃO
+Versão anterior continua como backup. Perfil local migra mantendo os dados e o jogo preserva as órbitas, gravidade, flash, buracos e demais mecânicas. Os saves locais antigos da arena são aceitos. O save de universo continua manual.
+Testes automatizados: compra, saldo, remoção, troca, persistência, erro de armazenamento, dano real, cadência, aceleração, resfriamento, Arcade, protocolo, órbitas, munições e hangar anterior. FPS e toque em dispositivos Android reais ainda precisam ser conferidos.
