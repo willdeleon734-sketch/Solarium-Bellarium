@@ -1,0 +1,52 @@
+SOLARIUM BELLARIUM — V17 · MOBILIDADE ESTELAR
+Uma realização Estúdio Moryá.
+
+ATUALIZAÇÃO SEM TROCAR O APK
+Extraia o ZIP externo e substitua updates/game.zip e updates/version.json
+no seu repositório GitHub Pages. Feche e reabra o APK conectado à internet.
+Todos os participantes Wi-Fi devem atualizar para V17 e o anfitrião deve
+reiniciar a sala. Para hospedar no PC, use os arquivos de host/ (node server.js).
+O ZIP interno game.zip e o manifesto version.json são os arquivos do atualizador.
+
+NOVIDADES
+- Painel órbitas/mapa/pausa/zoom/guia logo abaixo do HUD de status superior esquerdo.
+  Analógico isolado no canto inferior esquerdo; demais botões mantidos.
+- Flash: toque direto no botão, inclusive durante o uso do analógico. Direção
+  escolhida ao pressionar; o motor confirma o salto e o cliente corrige a posição.
+  Alcance 220 unidades. Tecla F continua funcionando.
+- Astronauta: aceleração 1,65, arrasto .975, limite 7,5 unidades por passo,
+  comparado à aceleração .45 e arrasto .965 anteriores. Dash animado de 180
+  unidades, com impulso inicial de 48 e deslocamento restante em 220 ms.
+  Flash e dash usam recarga de 5 segundos, compartilhada entre as duas formas.
+  O disparo e as animações dos alienígenas permanecem.
+- Asteroides: 2 a 5 moedas por tamanho (raio 10–20), cometas: 5.
+  Uma única coleta com valor indicado, não cinco objetos. Se o limite de
+  pickups da arena estiver cheio, a recompensa é creditada diretamente.
+- Planetas inimigos destruídos: 5 a 10 moedas, conforme o tamanho, creditadas
+  diretamente ao vencedor. Fusão de aliados não é destruição inimiga.
+- Portal: singularidade e buraco branco permanecem conectados nos dois sentidos.
+  Só seu proprietário pode usar. Chegue a até 115 unidades e pressione TELEPORTAR
+  ou VOLTAR. A saída ocorre a 92 unidades do portal oposto; aguarde 1,5s e pressione
+  de novo se quiser voltar. Pode ser usado também pelo astronauta. Ambos os
+  portais aparecem no mapa e o guia indica o mais próximo. Como antes, a nova
+  singularidade substitui o par anterior do mesmo piloto. Galáxias são preservadas.
+- Hangar durante ejeção voluntária: botão ADQUIRIR OUTRA NAVE no traje de emergência,
+  além do hangar no menu de pausa. A compra/reconstrução válida elimina o antigo
+  OVNI camuflado (efeito visível só pelo dono quando ao alcance), e cria o novo
+  modelo onde o astronauta está, com 2.000/2.000 HP. Reconstrução com nave
+  destruída também passa a ter 2.000/2.000 HP. Custos existentes: 5 moedas de
+  reconstrução, mais o preço do modelo se ainda não foi desbloqueado.
+  A prévia da compra não destrói a antiga nave: primeiro valida o saldo e confirma.
+- Nível, XP, valores de HP máximo, danos, estoques, sistemas orbitais e
+  configurações dos tiros não foram alterados. Saves manuais antigos continuam
+  compatíveis; portais legados agora aceitam retorno.
+
+TESTES
+Sintaxe JS, estrutura do HUD, simulações do motor e cliente, multitouch, Flash
+com direção capturada no instante do toque, dash e movimento do traje, coleta
+de moeda, crédito por planeta, compras com saldo suficiente/insuficiente e
+sem duplicação, salvamento, reentrada com HP preservado, portal de ida/volta,
+regressões de órbitas, IA, mira, pulso, inventário, HTTP/UDP e 400 trocas WebSocket
+com oito jogadores simulados no computador. Não houve teste em aparelho Android
+físico nem validação visual por navegador nesta execução; validar o painel e a
+jogabilidade na prática. A física de órbitas permanece intacta.
