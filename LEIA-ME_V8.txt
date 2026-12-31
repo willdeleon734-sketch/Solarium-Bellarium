@@ -1,0 +1,24 @@
+SOLARIUM BELLARIUM — V8 | Arena otimizada
+Uma realização Estúdio Moryá.
+
+O APK instalado permanece igual. Esta atualização contém somente o jogo e o anfitrião opcional para computador.
+
+INSTALAÇÃO NO GITHUB
+1. Extraia este ZIP externo.
+2. No repositório https://willdeleon734-sketch.github.io/Solarium-Bellarium/ mantenha a estrutura existente.
+3. Substitua os dois arquivos da pasta updates/ do repositório, game.zip e version.json, pelos arquivos da pasta updates/ deste pacote. Não descompacte game.zip no GitHub.
+4. Aguarde a publicação do GitHub Pages. Todos os jogadores devem fechar e reabrir o APK com internet para baixar a V8. Reinicie a sala/anfitrião após a atualização.
+5. Se hospedar no PC, substitua também a pasta host/ local e inicie pelo INICIAR_WIFI.bat (Windows) ou iniciar_wifi.sh (Linux/macOS, com Node.js instalado).
+
+O APK existente carrega arena-engine.js a partir do pacote atualizado e mantém o mesmo protocolo de descoberta (2). A V8 exige um anfitrião V8 para não misturar regras de combate. O save offline manual permanece preservado.
+
+ALTERAÇÕES
+- Online: renderização plana, sem partículas de aceleração, rastros de planeta, ondas, halos, efeitos decorativos do Flash ou portais. Feedback de combate simples, contornos de propriedade nos corpos, HP e nomes preservados. O círculo ao redor das naves foi removido. As rotas começam ocultas e podem ser ligadas para ver os vínculos e guias dos próprios sóis.
+- Menos tráfego: sincronização a cada 100 ms, raio local de 2600, máximo de 16 asteroides, 2 próximos por jogador quando houver espaço, 1 cometa simultâneo, até 24 ouros, 120 tiros e menos efeitos de impacto. Cometas e asteroides reaparecem durante a exploração.
+- Flash no antigo lugar do tiro; tiro de farm no antigo lugar do Flash. Mira inimiga e turbo continuam no mesmo lugar, inclusive offline.
+- Planetas nascem vinculados ao sol próprio mais próximo; se não houver sol próprio, não há drop. Ao transferir, apenas sóis do mesmo proprietário são elegíveis; direção alternada e bloqueio da órbita anterior por uma translação continuam. Após a destruição do último sol, o planeta fica em movimento livre até ter outro sol próprio.
+- Planetas aliados continuam se fundindo e ficando mais fortes; planetas rivais causam dano mútuo por contato, com intervalo de 360 ms por par, sem fusão. Planetas causam dano a sóis adversários e cometas; seus próprios sóis ficam protegidos. Destruição de inimigos concede XP, sem alterar a pontuação por destruição de naves.
+- Buracos negros, portais, Flash, turbo, seleção da nave e mira guiada preservados. Os modos Deluxe e Arcade offline mantêm os efeitos visuais e a física originais (apenas a troca de posição dos dois botões também se aplica neles).
+
+VALIDAÇÃO
+Testes automatizados de 8 pilotos simulados, órbitas, colisões, cometas, fusão, cores, limites de objetos, 2 clientes HTTP simultâneos com descoberta UDP, cliente HTML com controles mobile, mira, save manual e modos offline. Desempenho e instalação em aparelhos físicos ainda precisam de confirmação no seu teste.
