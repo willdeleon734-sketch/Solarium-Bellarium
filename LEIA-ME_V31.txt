@@ -1,0 +1,49 @@
+SOLARIUM BELLARIUM — V31 · DESAFIO ESTELAR
+Uma realização Estúdio Moryá
+
+ATUALIZAÇÃO
+Substitua updates/game.zip e updates/version.json no GitHub e reabra o
+APK ou EXE. Não é necessário reinstalar. A versão do pacote é 31,
+mas o protocolo de jogo em rede permanece 30. As salas Wi-Fi da V30
+continuam compatíveis. A nova modalidade de 10 minutos é local/offline.
+Para host independente no computador, a pasta host está incluída.
+
+PARTIDA · 10 MIN
+Novo modo no menu inicial. Uma arena independente começa do zero, com
+três pilotos bots e a nave que o jogador possui/equipou. Não altera o
+universo Deluxe, Horda ou a arena Arcade já existente.
+A partida termina após 10 minutos de simulação ativa. No modo local,
+a pausa e o hangar pausam o relógio quando a simulação está pausada.
+No fim, o motor congela a partida; não aceita novos disparos, ações ou
+recompensas. Durante a partida é possível renascer como no Arcade normal.
+A XP acumulada inclui toda XP da partida, inclusive depois do nível 15.
+A carteira e a maestria são contabilizadas em tempo real, sem pagamento
+duplicado no painel de resultados. Se abandonar, mantém o que já ganhou,
+mas aquela partida não conta para os recordes.
+Não há save/carregamento da partida temporária; os saves normais continuam
+manuais e independentes.
+
+PONTUAÇÃO E RECORDES
+Score = XP acumulada + (10 × ouro coletado) + (100 × abates/pontos de combate).
+O painel exibe cronômetro, score, XP e ouro em tempo real.
+Nos últimos 60 segundos o cronômetro muda de cor; ao ultrapassar a
+melhor pontuação, o placar destaca o novo recorde.
+Ao completar a partida, aparece o resumo de score, XP, ouro e abates.
+O menu RECORDES inclui melhor score, maior XP, maior ouro coletado,
+maior número de ondas concluídas no modo Horda, as 5 melhores partidas
+ordenadas por score e o total de XP e ouro em partidas completas.
+Recordes são pessoais, armazenados no dispositivo, separados dos saves
+de mundo. Não existe ranking global ou conta online nesta versão.
+No modo Horda, o recorde só avança quando uma onda já iniciada termina
+(sem alienígenas ativos daquela onda), não ao simplesmente gerar inimigos.
+As regras originais da Horda e do Arcade foram mantidas.
+
+VALIDAÇÃO
+Testados automaticamente: limite exato de 600.000 ms na simulação,
+XP mesmo no nível 15, cálculo do score, moedas e maestria, pausa,
+isolamento de arena, fim único, abandono, ranking ordenado, recorde
+de ondas, proteção de save, controles, economia V30, ondas V29,
+órbitas, bots, e sincronização de rede delta da V30.
+Sprites, imagens do hangar, efeitos, otimizações gráficas e server.js
+foram preservados. Nenhum asset pesado novo.
+Ainda não foram medidos FPS e layout num celular físico.
