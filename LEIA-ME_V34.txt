@@ -1,0 +1,47 @@
+SOLARIUM BELLARIUM — V34 · PRIMEIRO VOO
+Uma realização Estúdio Moryá
+
+ATUALIZAÇÃO DO JOGO
+1. Extraia este ZIP. No repositório GitHub de sempre, substitua
+   updates/game.zip e updates/version.json.
+2. Reabra o APK ou EXE existente para instalar o novo jogo.
+3. Todos os jogadores do Wi-Fi devem atualizar e reiniciar a sala.
+   Para hospedagem em PC, substitua também a pasta host.
+4. O APK antigo conserva a tela nativa antiga até ser substituído
+   por um APK novo compilado; a tela HTML de abertura já foi renovada.
+
+TUTORIAL ÚNICO
+No primeiro clique em Deluxe, Horda, Arcade, Partida ou Wi-Fi,
+inicia-se o treinamento em universo temporário, mesmo sem Internet.
+Após a conclusão, o modo escolhido é aberto automaticamente.
+A conclusão salva apenas a preferência solarium-tutorial-v34
+no armazenamento local. Não é um save automático do universo.
+O treinamento não usa o saldo real, não dá maestria, não altera
+recordes, não destrói estruturas e não começa uma sala online.
+Se fechar o jogo antes de concluir, o treinamento poderá reiniciar.
+O botão TUTORIAL RÁPIDO abre o mesmo roteiro em texto com o botão
+destacado, avançar e voltar. Abrir esse guia marca o tutorial
+como dispensado; ele continua acessível no menu a qualquer momento.
+Durante a prática, também é possível trocar para o guia rápido.
+
+A prática tem 40 etapas: destruir asteroide, pilotar, ejetar,
+flutuar, dash, embarcar, turbo, flash, atirar no inimigo, curar,
+bomba, Sol, planeta, órbitas, guia, gravidade, buraco negro,
+teleportar e retornar, PEM, especial, polaridade, remover Sol,
+minimapa, Atlas, rota, zoom, hangar, oficina, vestiário, pausa,
+sensor, tamanho do analógico, gráficos, save, load, origem e retomar.
+As situações são preparadas no simulador para que não seja preciso
+farmar artefatos, desbloquear naves ou esperar todo o progresso.
+A Quasar de treinamento, o nível 15 e o portal acelerado ficam
+somente no simulador. Os botões de configuração e ações destrutivas
+são explicados sem alterar as preferências, nem apagar saves.
+A mira individual de naves no Arcade/Wi-Fi é explicada; o tiro de
+treinamento é praticado contra um alienígena offline.
+As instruções têm teclas equivalentes de PC no Tutorial Rápido.
+Os controles continuam existentes e o real universo preservado.
+
+MANTIDO
+Motor V33, protocolos, arte, maestria, mapas, satélites, bot, save
+manual, modos e física. Sem mudança no APK antigo por este ZIP.
+Teste automatizado do roteiro completo e regressões; não há
+medição de layout ou FPS em Android físico nesta entrega.
